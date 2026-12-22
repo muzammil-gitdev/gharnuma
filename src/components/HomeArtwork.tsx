@@ -1,4 +1,4 @@
-import grain from '../assets/grain.png'
+import grain from '../assets/grain.webp'
 
 /** Original architectural collage: a home built from stone blocks under a low sun. */
 export default function HomeArtwork() {

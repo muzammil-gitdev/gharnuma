@@ -1,6 +1,6 @@
 import { motion } from 'framer-motion'
 import { CalendarCheck, Clock3, PhoneCall, Zap } from 'lucide-react'
-import workspace from '../assets/photos/workspace.png'
+import workspace from '../assets/photos/workspace.webp'
 import Orbits from './Orbits'
 import Reveal from './Reveal'
 import SectionHeading from './SectionHeading'

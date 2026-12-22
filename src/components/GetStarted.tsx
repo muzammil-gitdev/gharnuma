@@ -1,5 +1,5 @@
 import { motion } from 'framer-motion'
-import welcome from '../assets/photos/welcome.png'
+import welcome from '../assets/photos/welcome.webp'
 import Dunes from './Dunes'
 import Reveal from './Reveal'
 import WhatsAppButton from './WhatsAppButton'

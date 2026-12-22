@@ -1,6 +1,6 @@
 import { motion } from 'framer-motion'
 import { CalendarCheck, CheckCheck, Clock3, Headset, Timer } from 'lucide-react'
-import livingRoom from '../assets/photos/living.png'
+import livingRoom from '../assets/photos/living.webp'
 import WhatsAppButton from './WhatsAppButton'
 
 const trust = [
