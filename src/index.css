@@ -1,0 +1,33 @@
+@import "tailwindcss";
+
+@theme {
+  --color-navy: #0B3D2A;
+  --color-night: #06241A;
+  --color-bone: #E3E6D6;
+  --color-paper: #F7F5EC;
+  --color-ink: #10201A;
+  --color-muted: #55615A;
+  --color-sand: #B08D5B;
+  --color-rust: #0F5A38;
+  --color-whatsapp: #25D366;
+  --font-dot: "Doto Variable", monospace;
+  --font-display: "Manrope Variable", system-ui, sans-serif;
+  --font-sans: "Inter Variable", system-ui, sans-serif;
+  --animate-float: float 7s ease-in-out infinite;
+  @keyframes float { 0%, 100% { translate: 0 0; } 50% { translate: 0 -8px; } }
+}
+
+html { scroll-behavior: smooth; }
+body { background: var(--color-paper); color: var(--color-ink); font-family: var(--font-sans); -webkit-font-smoothing: antialiased; overflow-x: clip; }
+section[id] { scroll-margin-top: 4.5rem; }
+h1, h2, h3 { font-family: var(--font-display); text-wrap: balance; }
+:focus-visible { outline: 3px solid var(--color-sand); outline-offset: 3px; }
+
+@media (prefers-reduced-motion: reduce) {
+  html { scroll-behavior: auto; }
+  *, *::before, *::after { animation: none !important; transition: none !important; }
+}
+
+/* Paper and stone grain, after the collage reference */
+.grain { background-image: url("./assets/grain.png"); background-size: 256px; }
+.halftone { background-image: radial-gradient(currentColor 1px, transparent 1.4px); background-size: 6px 6px; }
