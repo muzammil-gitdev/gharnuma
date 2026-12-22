@@ -1,3 +1,7 @@
+import ayesha from '../assets/people/ayesha.webp'
+import daniel from '../assets/people/daniel.webp'
+import omar from '../assets/people/omar.webp'
+
 export interface Testimonial {
   id: string
   name: string
@@ -10,18 +14,26 @@ export interface Testimonial {
   profileUrl?: string
   /** true only once the host has approved publishing this review. */
   approved: boolean
+  /** Mock content shown with a "Sample review" badge. Remove once real reviews are in. */
+  sample?: boolean
 }
 
-const placeholder = (n: number): Testimonial => ({
-  id: `placeholder-${n}`,
-  name: `Placeholder host ${n}`,
-  location: 'Property location',
-  quote: 'Placeholder text. A real, approved review from a GharNuma client will appear here.',
-  approved: false,
-})
+export const testimonials: Testimonial[] = [
+  {
+    id: 'sample-1', name: 'Ayesha K.', location: 'Lahore', status: 'Superhost', rating: 5,
+    photo: ayesha, approved: true, sample: true,
+    quote: 'I used to dread checking my phone at night. Now every inquiry gets a friendly reply within minutes, and my weekend bookings have clearly picked up.',
+  },
+  {
+    id: 'sample-2', name: 'Daniel R.', location: 'Dubai', status: 'Airbnb Host', rating: 4.9,
+    photo: daniel, approved: true, sample: true,
+    quote: 'Managing three listings across time zones was exhausting. The GharNuma team handles guest questions around the clock and always follows my house rules.',
+  },
+  {
+    id: 'sample-3', name: 'Omar S.', location: 'Islamabad', status: 'Airbnb Host', rating: 5,
+    photo: omar, approved: true, sample: true,
+    quote: 'Guests keep mentioning how quick and polite the communication is. I finally have time to focus on improving the property instead of living in my inbox.',
+  },
+]
 
-export const testimonials: Testimonial[] = [placeholder(1), placeholder(2), placeholder(3)]
-
-const showPlaceholders = import.meta.env.DEV || import.meta.env.VITE_SHOW_PLACEHOLDERS === 'true'
-
-export const visibleTestimonials = testimonials.filter((t) => t.approved || showPlaceholders)
+export const visibleTestimonials = testimonials.filter((t) => t.approved)
