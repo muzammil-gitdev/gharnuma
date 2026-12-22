@@ -9,7 +9,7 @@ export default function Footer() {
       <div className="mx-auto max-w-6xl px-5 sm:px-8">
         <div className="grid gap-10 md:grid-cols-[1.6fr_1fr_1fr]">
           <div>
-            <Logo light />
+            <Logo light className="h-14" />
             <p className="mt-4 font-display font-bold">Har Ghar Apna Ghar.</p>
             <p className="mt-2 max-w-sm text-sm leading-6 text-white/60">Airbnb co-hosting and customer support for hosts, with guest inquiries, booking management and dedicated human assistance around the clock.</p>
           </div>

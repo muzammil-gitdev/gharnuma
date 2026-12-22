@@ -1,9 +1,9 @@
-export default function Logo({ light = false }: { light?: boolean }) {
+export default function Logo({ light = false, className = 'h-12' }: { light?: boolean; className?: string }) {
   return (
     <img
-      src="/gnuma-logo.webp"
+      src={light ? '/gnuma-logo-light.webp' : '/gnuma-logo-dark.webp'}
       alt="GharNuma — Har Ghar Apna Ghar"
-      className={light ? 'h-16 w-auto rounded-xl bg-white px-3' : 'h-12 w-auto mix-blend-multiply sm:h-14'}
+      className={`w-auto ${className}`}
     />
   )
 }
