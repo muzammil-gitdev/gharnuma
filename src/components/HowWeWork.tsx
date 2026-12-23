@@ -3,7 +3,6 @@ import { FileSignature, Headset, MessagesSquare, UserPlus } from 'lucide-react'
 import Dunes from './Dunes'
 import Orbits from './Orbits'
 import SectionHeading from './SectionHeading'
-import WhatsAppButton from './WhatsAppButton'
 
 const steps = [
   { icon: FileSignature, title: 'Sign the Contract', text: ['We discuss your hosting requirements, explain our services and sign a service agreement outlining our responsibilities.'] },
@@ -30,7 +29,7 @@ export default function HowWeWork() {
               {i < steps.length - 1 && (
                 <span aria-hidden="true" className="absolute top-14 bottom-0 left-7 border-l-2 border-dashed border-ink/30 lg:top-7 lg:-right-8 lg:bottom-auto lg:left-14 lg:border-t-2 lg:border-l-0" />
               )}
-              <motion.span whileHover={{ scale: 1.12, rotate: -6 }} className="absolute left-0 grid size-14 place-items-center rounded-full border border-ink bg-paper text-ink lg:static">
+              <motion.span whileHover={{ scale: 1.12, rotate: -6 }} className="absolute left-0 grid size-14 place-items-center rounded-md border border-ink bg-paper text-ink lg:static">
                 <Icon className="size-6" strokeWidth={1.6} aria-hidden="true" />
               </motion.span>
               <p className="font-dot text-base font-black text-rust lg:mt-6">Step {String(i + 1).padStart(2, '0')}</p>
@@ -42,7 +41,6 @@ export default function HowWeWork() {
 
         <div className="mt-14 flex flex-col items-start gap-6 border-t border-ink/10 pt-8 md:flex-row md:items-center md:justify-between">
           <p className="font-display text-2xl font-bold tracking-tight">Your property. Your rules. Our dedicated support.</p>
-          <WhatsAppButton label="Get Started Today" className="w-full sm:w-auto" />
         </div>
       </div>
       <div className="mt-16"><Dunes className="text-paper" /></div>

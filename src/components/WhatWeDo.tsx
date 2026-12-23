@@ -33,7 +33,7 @@ export default function WhatWeDo() {
         </SectionHeading>
 
         <Reveal className="mt-14">
-          <figure className="relative overflow-hidden rounded-sm">
+          <figure className="relative overflow-hidden rounded-md">
             <motion.img src={workspace} alt="A GharNuma support team member on a headset replying to guest messages" loading="lazy" className="aspect-[16/9] w-full object-cover sm:aspect-[21/9]" whileHover={{ scale: 1.04 }} transition={{ duration: 0.8, ease: "easeOut" }} />
             <div aria-hidden="true" className="absolute inset-0 bg-gradient-to-t from-night/70 via-transparent to-transparent" />
             <figcaption className="absolute bottom-4 left-5 font-dot text-sm font-bold tracking-[0.18em] text-white sm:bottom-6 sm:left-8">REAL PEOPLE. REAL REPLIES. ALL NIGHT LONG.</figcaption>

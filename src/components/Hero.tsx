@@ -1,8 +1,6 @@
 import { motion } from 'framer-motion'
 import { Play } from 'lucide-react'
-import livingRoom from '../assets/photos/living.webp'
-import { whatsappUrl } from '../config/site'
-import WhatsAppButton from './WhatsAppButton'
+import heroImage from '../assets/photos/hero.webp'
 
 const stats = [
   { value: '24/7', label: 'Guest support' },
@@ -14,12 +12,12 @@ export default function Hero() {
   return (
     <section id="home" className="relative isolate min-h-svh overflow-hidden bg-night text-white">
       <motion.img
-        src={livingRoom} alt="A sunlit, welcoming living room in a well-hosted apartment"
+        src={heroImage} alt="A wall of beautiful Airbnb properties, from mountain homes to city apartments"
         className="absolute inset-0 -z-20 size-full object-cover object-center"
         initial={{ scale: 1.12 }} animate={{ scale: 1 }} transition={{ duration: 1.8, ease: 'easeOut' }}
       />
-      <div aria-hidden="true" className="absolute inset-0 -z-10 bg-gradient-to-b from-night/70 via-night/35 to-night/85" />
-      <div aria-hidden="true" className="absolute inset-0 -z-10 bg-gradient-to-r from-night/70 via-transparent to-transparent" />
+      <div aria-hidden="true" className="absolute inset-0 -z-10 bg-gradient-to-b from-night/60 via-night/20 to-night/70" />
+      <div aria-hidden="true" className="absolute inset-0 -z-10 bg-gradient-to-r from-night/80 via-night/30 to-transparent" />
 
       <div className="relative mx-auto flex min-h-svh w-full max-w-[90rem] flex-col justify-between px-5 pt-28 pb-8 sm:px-10 sm:pt-36">
         <motion.div className="my-auto py-10" initial={{ opacity: 0, y: 24 }} animate={{ opacity: 1, y: 0 }} transition={{ duration: 0.8 }}>
@@ -29,19 +27,16 @@ export default function Hero() {
 
           <div className="mt-10 flex flex-wrap items-center gap-x-8 gap-y-5">
             <a href="#how-we-work" className="group flex items-center gap-4 text-sm font-semibold tracking-[0.2em] uppercase">
-              <span className="grid size-14 place-items-center rounded-full border border-white/70 transition group-hover:bg-white group-hover:text-night">
+              <span className="grid size-14 place-items-center rounded-md border border-white/70 transition group-hover:bg-white group-hover:text-night">
                 <Play className="size-5 fill-current" aria-hidden="true" />
               </span>
               How it works
             </a>
-            <WhatsAppButton label="Let's Talk" variant="whatsapp" className="!rounded-none !px-8 uppercase tracking-wider" />
           </div>
         </motion.div>
 
         <div className="mt-16 grid items-end gap-8 lg:grid-cols-[1fr_auto_1fr]">
-          <a href={whatsappUrl} target="_blank" rel="noopener noreferrer" className="hidden text-xs font-medium tracking-[0.2em] text-white/70 uppercase transition hover:text-white lg:block">
-            WhatsApp
-          </a>
+          <div aria-hidden="true" className="hidden lg:block" />
 
           <motion.dl
             initial={{ opacity: 0, y: 20 }} animate={{ opacity: 1, y: 0 }} transition={{ duration: 0.8, delay: 0.4 }}
@@ -57,7 +52,7 @@ export default function Hero() {
 
           <motion.div
             initial={{ opacity: 0, x: 20 }} animate={{ opacity: 1, x: 0 }} transition={{ duration: 0.8, delay: 0.6 }}
-            className="border-l-2 border-sand bg-night/55 p-5 backdrop-blur-sm lg:ml-auto lg:max-w-xs"
+            className="rounded-md border-l-2 border-sand bg-night/55 p-5 backdrop-blur-sm lg:ml-auto lg:max-w-xs"
           >
             <p className="text-sm font-bold tracking-wider uppercase">GharNuma</p>
             <p className="mt-2 text-sm leading-6 text-white/75">

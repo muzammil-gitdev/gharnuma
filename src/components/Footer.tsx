@@ -1,7 +1,6 @@
 import { SOCIAL_LINKS } from '../config/site'
 import { navLinks } from '../data/nav'
 import Logo from './Logo'
-import WhatsAppButton from './WhatsAppButton'
 
 export default function Footer() {
   return (
@@ -19,9 +18,8 @@ export default function Footer() {
             </ul>
           </nav>
           <div>
-            <WhatsAppButton label="Chat on WhatsApp" className="!bg-paper !text-ink" />
             {SOCIAL_LINKS.length > 0 && (
-              <ul className="mt-5 flex gap-4 text-sm">
+              <ul className="flex gap-4 text-sm">
                 {SOCIAL_LINKS.map((s) => <li key={s.href}><a href={s.href} target="_blank" rel="noopener noreferrer">{s.label}</a></li>)}
               </ul>
             )}
