@@ -21,9 +21,10 @@ export default function Hero() {
 
       <div className="relative mx-auto flex min-h-svh w-full max-w-[90rem] flex-col justify-between px-5 pt-28 pb-8 sm:px-10 sm:pt-36">
         <motion.div className="my-auto py-10" initial={{ opacity: 0, y: 24 }} animate={{ opacity: 1, y: 0 }} transition={{ duration: 0.8 }}>
-          <h1 className="max-w-4xl text-[2.3rem] leading-[1] font-extrabold tracking-[0.01em] uppercase sm:text-6xl xl:text-[5rem]">
-            Stop Missing<br />Bookings.<span className="block text-sand">Host Smarter.</span>
+          <h1 className="max-w-4xl text-[2rem] leading-[1.05] font-extrabold tracking-[0.01em] uppercase sm:text-5xl xl:text-[4.25rem]">
+            Your Dedicated <span className="text-sand">24/7 Airbnb</span> Guest Support Team.
           </h1>
+          <p className="mt-5 text-xl font-medium text-sand sm:text-2xl">Never Miss a Guest Message Again.</p>
 
           <div className="mt-10 flex flex-wrap items-center gap-x-8 gap-y-5">
             <a href="#how-we-work" className="group flex items-center gap-4 text-sm font-semibold tracking-[0.2em] uppercase">
