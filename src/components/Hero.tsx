@@ -1,5 +1,5 @@
 import { motion } from 'framer-motion'
-import { Play } from 'lucide-react'
+import { ArrowDown } from 'lucide-react'
 import heroImage from '../assets/photos/hero.webp'
 
 const stats = [
@@ -29,7 +29,7 @@ export default function Hero() {
           <div className="mt-10 flex flex-wrap items-center gap-x-8 gap-y-5">
             <a href="#how-we-work" className="group flex items-center gap-4 text-sm font-semibold tracking-[0.2em] uppercase">
               <span className="grid size-14 place-items-center rounded-md border border-white/70 transition group-hover:bg-white group-hover:text-night">
-                <Play className="size-5 fill-current" aria-hidden="true" />
+                <ArrowDown className="size-5 transition-transform group-hover:translate-y-0.5" aria-hidden="true" />
               </span>
               How it works
             </a>
